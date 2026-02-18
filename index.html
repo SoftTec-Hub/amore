@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>"AMORE" - The Fashion Boutique</title>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      .navbar {
+        display: flex;
+        background-color: black;
+        width: 100%;
+        align-items: center;
+        padding-inline-start: 76px;
+        z-index: 1;
+        position: fixed;
+        top: 96px;
+        left: 0px;
+        column-gap: 25px;
+      }
+
+      .navbar a {
+        padding: 7px 0;
+        color: white;
+        text-decoration: none;
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        margin-right: 40px;
+      }
+
+      .navbar a:hover {
+        background-color: white;
+        color: black;
+      }
+
+      .navbar a::first-letter {
+        font: size 13px;
+      }
+
+      .header-upper {
+        display: flex;
+        align-items: center;
+        justify-content: right;
+        padding-right: 56px;
+        gap: 15px;
+        height: 36px;
+        min-height: 36px;
+        background: #f7f7f7;
+        width: 100%;
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        z-index: 1;
+      }
+
+      .header-upper a {
+        color: #000000;
+        text-decoration: none;
+        font-size: 11px;
+        font-weight: 500;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .header-lower {
+        display: flex;
+        align-items: center;
+        padding-left: 76px;
+        padding-right: 40px;
+        margin-right: 36px;
+        justify-content: space-between;
+        height: 60px;
+        min-height: 60px;
+        background: white;
+        width: 100%;
+        position: fixed;
+        top: 36px;
+        left: 0px;
+        z-index: 1;
+      }
+
+      .lower-left {
+        display: flex;
+        gap: 0.95rem;
+        align-items: center;
+      }
+
+      .lower-left a {
+        color: #000;
+        text-decoration: none;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 28px;
+        font-weight: 540;
+        letter-spacing: 3px;
+      }
+
+      .search-box {
+        display: flex;
+        align-items: center;
+        border-style: solid;
+        border-width: 0.5px;
+        border-radius: 20px;
+        background-color: #f7f7f7;
+      }
+
+      .search-box:hover {
+        background-color: white;
+      }
+
+      .lower-right {
+        display: flex;
+        align-items: center;
+        padding-right: 40px;
+        justify-content: right;
+        gap: 0.95rem;
+      }
+
+      .lower-right a {
+        font-family: "Poppins", sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+      }
+
+      .header-lower > .lower-right {
+        align-items: center;
+      }
+
+      .text-container-row1 {
+        position: absolute;
+        font-family: sans-serif;
+        color: rgb(255, 255, 255);
+        right: 50%;
+        bottom: 0;
+        padding: 0px;
+        text-align: center;
+      }
+
+      .text-container-row2 {
+        position: absolute;
+        font-family: sans-serif;
+        color: rgb(255, 255, 255);
+        right: 20%;
+        bottom: 0;
+        padding: 0px;
+        text-align: center;
+      }
+      .news-banner {
+        display: flex;
+        position: relative;
+        top: 135px;
+        left: 0px;
+        width: 100%;
+        height: 70px;
+        justify-content: center;
+        align-items: center;
+      }
+      .carousel {
+        position: absolute;
+        margin-top: 120px;
+        z-index: -1;
+      }
+
+      .carousel p {
+        font-family: "Poppins", sans-serif !important;
+        font-size: 18px;
+      }
+
+      @keyframes fly-news {
+        from {
+          transform: translateY(120px);
+        }
+        to {
+          transform: translateY(-150px);
+        }
+      }
+
+      .news-1 {
+        animation-name: fly-news;
+        animation-duration: 15s;
+        animation-iteration-count: infinite;
+        animation-timing-function: steps(3);
+      }
+      .news-2 {
+        animation-name: fly-news;
+        animation-duration: 15s;
+        animation-iteration-count: infinite;
+        animation-timing-function: steps(3);
+        animation-delay: 5s;
+      }
+      .news-3 {
+        animation-name: fly-news;
+        animation-duration: 15s;
+        animation-iteration-count: infinite;
+        animation-timing-function: steps(3);
+        animation-delay: 10s;
+      }
+
+      .row1 {
+        width: 100%;
+        position: relative;
+        top: 130px;
+        left: 0px;
+        background-color: white;
+      }
+
+      .img-row1 {
+        width: 100%;
+      }
+
+      .text-container-row2 {
+        position: absolute;
+        font-family: sans-serif;
+        color: rgb(255, 255, 255);
+        right: 50%;
+        bottom: 0;
+        padding: 0px;
+        text-align: center;
+      }
+
+      .band-brand-logo {
+        overflow: hidden;
+        background: white;
+        position: relative;
+        top: 150px;
+        white-space: nowrap;
+      }
+
+      .logos img {
+        height: 50px;
+        margin-bottom: 10px;
+      }
+
+      @keyframes flow {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-100%);
+        }
+      }
+
+      .logos {
+        display: inline-block;
+        animation-duration: 40s;
+        animation-name: flow;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+      }
+
+      .band-brand-logo:hover .logos {
+        animation-play-state: paused;
+      }
+
+      .row2 {
+        display: flex;
+        width: 100%;
+        position: relative;
+        top: 190px;
+        left: 0px;
+        background-color: white;
+        white-space: nowrap;
+        overflow: hidden;
+        justify-content: space-evenly;
+      }
+
+      footer {
+        text-align: center;
+        font-family: "Times New Roman", Times, serif;
+        font-size: 10px;
+        padding: 3px;
+        background-color: #f7f7f7;
+        color: black;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+      }
+
+      /* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+      @media screen and (max-width: 700px) {
+        .row2,
+        .navbar {
+          flex-direction: column;
+          /*text-align: center;*/
+          align-items: center;
+        }
+
+        .img-row2-left {
+          width: 100%;
+          height: auto;
+        }
+
+        .row1,
+        .row2,
+        .band-brand-logo,
+        .news-banner {
+          top: 380px;
+        }
+
+        .carousel p {
+          font-size: 15px;
+        }
+      }
+
+      .social-network {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 350px;
+        position: relative;
+        background: white;
+        top: 300px;
+        justify-content: center;
+      }
+
+      .social-network p {
+        margin: 0;
+        font-family: "Poppins", sans-serif !important;
+        color: #000000;
+        font-size: 0.875rem;
+        letter-spacing: 0.0075rem;
+        line-height: 1.5;
+        font-weight: 400px;
+        text-align: center;
+        text-transform: none;
+      }
+
+      .SN-logos {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        padding: 10px;
+        gap: 15px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="header-upper">
+      <div
+        style="padding: 0 15px; border-right-style: solid; border-width: 0.5px"
+      >
+        <a href="store-location.html">Store Location</a>
+      </div>
+      <div><a href="help.html">Help</a></div>
+    </div>
+
+    <div class="header-lower">
+      <div class="lower-left">
+        <div>
+          <a href="index.html">AMORE</a>
+        </div>
+        <form>
+          <div class="search-box">
+            <input
+              type="text"
+              id="search-product-brand"
+              placeholder="Serch product or brand"
+              style="
+                width: 336px;
+                height: 36px;
+                padding: 0 3.125rem 0 0.75rem;
+                outline: none;
+                border: none;
+                background-color: transparent;
+              "
+            />
+
+            <button style="border-style: none; background-color: transparent">
+              <img src="search-input-button.svg" alt="search icon" />
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div class="lower-right">
+        <a href="https://www.amore.com/register"
+          ><img src="next_my-account_desktop.svg" alt="account register image"
+        /></a>
+        <a href="https://www.amore.com/favourite"
+          ><img src="favourites-inactive-large.svg" alt="favourite image"
+        /></a>
+        <a href="https://www.amore.com/shoppingbag"
+          ><img src="shopping-bag-large.svg" alt="shopping bag image"
+        /></a>
+        <a
+          href="https://www.amore.com/checkout"
+          style="
+            text-decoration: none;
+            color: #ffffff;
+            background-color: rgb(0, 122, 122);
+            width: 126px;
+            height: 42px;
+            border-style: solid;
+            border-radius: 2rem;
+            text-align: center;
+            padding-top: 10px;
+          "
+          >Checkout</a
+        >
+      </div>
+    </div>
+
+    <div class="navbar">
+      <a href="https://www.amore.com/women">Women</a>
+      <a href="https://www.amore.com/men">Men</a>
+      <a href="https://www.amore.com/boys">Boys</a>
+      <a href="https://www.amore.com/girls">Girls</a>
+      <a href="https://www.amore.com/baby">Baby</a>
+      <a href="https://www.amore.com/sport">Sport</a>
+      <a href="https://www.amore.com/gift">Gifts</a>
+      <a href="https://www.amore.com/brand">Brands</a>
+    </div>
+
+    <div class="news-banner">
+      <div class="carousel">
+        <p class="news-1">
+          Enjoy <strong>free delivery</strong> to your
+          <strong>door-step*</strong>
+        </p>
+      </div>
+      <div class="carousel">
+        <p class="news-2">
+          Be in the know - Click on <strong>"Help"</strong> & Opt-in
+          <strong>E-mail</strong>
+        </p>
+      </div>
+      <div class="carousel">
+        <p class="news-3">
+          Stock clearance sale - click on <strong>"stock-clearence"</strong>
+        </p>
+      </div>
+    </div>
+
+    <div class="row1">
+      <div>
+        <a href="https://www.amore.com/row1-link"
+          ><img
+            class="img-row1"
+            src="img-home\IMG_Row1-v1.jpg"
+            alt="img-row1"
+            style="padding-left: 50px; padding-right: 50px"
+          />
+          <!--<div class="text-container-row1" >
+                    <h1 style="margin: 0;">Sample</h1>
+                    <p style="margin: 5px 0;">Mountains Image with river</p>
+                </div>-->
+        </a>
+      </div>
+      <!--<div class="row1-img">        
+            <a href="https://www.amore.com/row1b-link"><img src="img-home\IMG_Row1b.jpg" alt="img-row1b" style="padding-right: 50px;"></a>            
+        </div>-->
+    </div>
+
+    <div class="band-brand-logo">
+      <div class="logos">
+        <img src="img-home\loveroses-womens-data.png" alt="" />
+        <img src="img-home\bakerbytedbaker-brands-data.png" alt="" />
+        <img src="img-home\crocs-brands-data.png" alt="" />
+        <img src="img-home\friendslikethese-brands-data.png" alt="" />
+        <img src="img-home\lipsy-brands-data.png" alt="" />
+        <img src="img-home\joules-brands-data.png" alt="" />
+        <img src="img-home\mintvelvet-brands-data.png" alt="" />
+        <img src="img-home\reiss-brands-data.png" alt="" />
+        <img src="img-home\skechers-brands-data.png" alt="" />
+        <img src="img-home\adidas-brands-data.png" alt="" />
+        <img src="img-home\phaseeight-womens-data.png" alt="" />
+        <img src="img-home\forevernew-womens-data.png" alt="" />
+        <img src="img-home\nike-brands-data.png" alt="" />
+      </div>
+
+      <div class="logos">
+        <img src="img-home\loveroses-womens-data.png" alt="" />
+        <img src="img-home\bakerbytedbaker-brands-data.png" alt="" />
+        <img src="img-home\crocs-brands-data.png" alt="" />
+        <img src="img-home\friendslikethese-brands-data.png" alt="" />
+        <img src="img-home\lipsy-brands-data.png" alt="" />
+        <img src="img-home\joules-brands-data.png" alt="" />
+        <img src="img-home\mintvelvet-brands-data.png" alt="" />
+        <img src="img-home\reiss-brands-data.png" alt="" />
+        <img src="img-home\skechers-brands-data.png" alt="" />
+        <img src="img-home\adidas-brands-data.png" alt="" />
+        <img src="img-home\phaseeight-womens-data.png" alt="" />
+        <img src="img-home\forevernew-womens-data.png" alt="" />
+        <img src="img-home\nike-brands-data.png" alt="" />
+      </div>
+    </div>
+
+    <div class="row2">
+      <div class="row2-img">
+        <div class="row2-left">
+          <a href="https://www.amore.com/row1-link"
+            ><img
+              class="img-row2-left"
+              src="img-home\IMG_Row2Left_v1.jpg"
+              alt="img-row1"
+            />
+            <!--<div class="text-container-row1" >
+                        <h1 style="margin: 0;">Sample</h1>
+                        <p style="margin: 5px 0;">Mountains Image with river</p>
+                    </div>-->
+          </a>
+        </div>
+      </div>
+
+      <div class="row2-img">
+        <div class="row2-right">
+          <a href="https://www.amore.com/row1b-link"
+            ><img src="img-home\IMG_Row2Right3.jpg" alt="img-row1b"
+          /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="social-network">
+      <p>Our Social Networks</p>
+      <div class="SN-logos">
+        <a href=""><img src="img-home\social-facebook.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-x.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-instagram.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-tiktok.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-pinterest.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-youtube.svg" alt="" /></a>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2024 August Amore Fashion boutique.All rights reserved | Design &
+      Developed by V.I.A. Fonseka - (094) 0775657844
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>"AMORE" - Customer Help Page</title>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      .header-upper {
+        display: flex;
+        align-items: center;
+        justify-content: right;
+        padding-right: 56px;
+
+        gap: 15px;
+
+        height: 36px;
+        min-height: 36px;
+        background: #f7f7f7;
+        width: 100%;
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        z-index: 1;
+        color: #000000;
+        text-decoration: none;
+        font-size: 0.75rem;
+        font-weight: 540;
+        font-family: "Poppins", sans-serif !important;
+      }
+
+      .header-upper a {
+        color: #000000;
+        text-decoration: none;
+        font-size: 0.75rem;
+        font-weight: 540;
+        font-family: "Poppins", sans-serif !important;
+      }
+
+      .header-lower {
+        display: flex;
+        align-items: center;
+        padding-left: 76px;
+        padding-right: 40px;
+        /*margin-left: 36px;*/
+        margin-right: 36px;
+        /*gap: 0.95rem;*/
+        justify-content: space-between;
+
+        height: 60px;
+        min-height: 60px;
+        background: white;
+        width: 100%;
+        position: fixed;
+        top: 36px;
+        left: 0px;
+        z-index: 1;
+        border-bottom-style: solid;
+        border-width: 0.5px;
+        border-color: #f7f7f7;
+      }
+
+      .lower-left {
+        display: flex;
+        gap: 0.95rem;
+        align-items: center;
+      }
+
+      .lower-left a {
+        color: #000;
+        text-decoration: none;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 28px;
+        font-weight: 540;
+        letter-spacing: 3px;
+      }
+
+      .row-1 {
+        display: flex;
+        width: 100%;
+        height: 73px;
+        position: relative;
+        top: 100px;
+        left: 0px;
+        justify-content: center;
+      }
+      .row-2 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        position: relative;
+        top: 100px;
+        left: 0px;
+        justify-content: center;
+        align-items: center;
+      }
+      .nls-title h3 {
+        font-family: "Poppins", sans-serif !important;
+        font-size: 24px;
+        font-weight: 500;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: normal;
+        letter-spacing: normal;
+        text-align: center;
+        color: #000;
+        margin-bottom: 24px;
+      }
+      .nls-text {
+        font-family: "Poppins", sans-serif !important;
+        font-size: 14px;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        outline: 0;
+        font-stretch: expanded;
+      }
+      .nls-text p {
+        margin: 0;
+        line-height: 24px;
+      }
+      /* .form{
+            display: flex;            
+            flex-direction: column;
+            width: 100%;
+            position: relative;
+        }*/
+      .input-email {
+        width: 288px;
+        height: 44px;
+        align-items: center;
+        border-style: solid;
+        border-width: 0.5px;
+        border-radius: 20px;
+        background-color: white;
+        margin: 10px 0;
+      }
+
+      /* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+      @media screen and (max-width: 700px) {
+        .row,
+        .navbar {
+          flex-direction: column;
+        }
+      }
+
+      .social-network {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 100px;
+        position: relative;
+        background: white;
+        top: 150px;
+        /*padding-bottom: 45px;*/
+        /*bottom: 5px;*/
+        justify-content: center;
+      }
+
+      .social-network p {
+        margin: 0;
+        font-family: "Poppins", sans-serif !important;
+        color: #000000;
+        font-size: 0.875rem;
+        letter-spacing: 0.0075rem;
+        line-height: 1.5;
+        font-weight: 400px;
+        text-align: center;
+        text-transform: none;
+      }
+      .SN-logos {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        padding: 10px;
+        gap: 15px;
+      }
+
+      footer {
+        text-align: center;
+        font-family: "Times New Roman", Times, serif;
+        font-size: 10px;
+        padding: 3px;
+        background-color: #f7f7f7;
+        color: black;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="header-upper">
+      <div
+        style="padding: 0 15px; border-right-style: solid; border-width: 0.5px"
+      >
+        076-1160420
+      </div>
+      <div><a href="#">Help</a></div>
+    </div>
+
+    <div class="header-lower">
+      <div class="lower-left">
+        <div><a href="index.html">AMORE</a></div>
+      </div>
+    </div>
+
+    <div class="row-1">
+      <img src="img-home\newsletter-icon.svg" alt="img-email" />
+    </div>
+
+    <div class="row-2">
+      <div class="nls-title">
+        <h3>Be In The Know</h3>
+      </div>
+
+      <div class="nls-text">
+        <p>
+          Keep up to date with the latest Next news, including exclusive offers
+          and not to be missed<br />sale and store events.<br />
+          Enter your email address below to opt in to email marketing.
+        </p>
+      </div>
+
+      <div class="form">
+        <form
+          name="subForm"
+          action="/action_page.php"
+          onsubmit="return validateForm()"
+          method="post"
+        >
+          <div class="input-email">
+            <input
+              type="text"
+              name="email"
+              placeholder="Enter your email here"
+              style="
+                font-size: 14px;
+                width: 288px;
+                height: 44px;
+                text-align: center;
+                padding: 4px 12px;
+                outline: none;
+                border: none;
+                background-color: transparent;
+              "
+            />
+          </div>
+          <button
+            type="submit"
+            value="Sumbit"
+            style="
+              text-decoration: none;
+              font-stretch: expanded;
+              font-size: 13px;
+              font-family: sans-serif;
+              font-weight: 600;
+              color: #ffffff;
+              background-color: rgb(0, 122, 122);
+              width: 288px;
+              height: 44px;
+              border-style: solid;
+              border-radius: 2rem;
+              text-align: center;
+              padding-top: 10px;
+            "
+          >
+            S U B S C R I B E
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="social-network">
+      <p>Our Social Networks</p>
+      <div class="SN-logos">
+        <a href=""><img src="img-home\social-facebook.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-x.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-instagram.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-tiktok.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-pinterest.svg" alt="" /></a>
+        <a href=""><img src="img-home\social-youtube.svg" alt="" /></a>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2024 August Amore Fashion boutique.All rights reserved | Design &
+      Developed by V.I.A. Fonseka - (094) 0775657844
+    </footer>
+
+    <script type="text/Javascript">
+      function validateForm(){
+          let x = document.forms["subForm"]["email"].value;
+          let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (x==""){
+              alert("name must be filled out")
+              return false;
+          } else if(!emailPattern.test(x)){
+              alert("Please enter a valid email address")
+              return false;
+          }
+      }
+    </script>
+  </body>
+</html>
